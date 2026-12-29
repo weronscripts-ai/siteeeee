@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "name": "savas1",
+      "email": "weronscripts@gmail.com",
+      "hash": "$argon2id$v=19$m=65536,t=2,p=1$VOCWHFaEbKxwFm2Mmqyf38pHVehwkuCa3JbVxoCxk4I$M+Fce1847WRd0uxD7GwZya0uoFSq+jZnTRPXTpSoRXU",
+      "created": "2026-12-26T16:07:31.187Z",
+      "token": "3e5a7ce2-0674-4351-95dd-d0ad0b45b2be",
+      "lastActive": "2026-12-28T09:12:02.874Z",
+      "bio": "",
+      "avatar": "/uploads/avatar-oh96ytu9.webp",
+      "ip": "127.0.0.1"
+    }
+  ]
+}

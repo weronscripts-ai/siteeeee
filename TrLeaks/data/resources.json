@@ -1,0 +1,23 @@
+{
+  "resources": [
+    {
+      "id": "narko-ara-jncl",
+      "title": "NARKO ARAÇ",
+      "category": "vehicles",
+      "author": "savas1",
+      "desc": "Fivem için türk tema narko araç",
+      "downloads": 3,
+      "rating": 0,
+      "votes": 0,
+      "date": "2026-12-28",
+      "size": "7",
+      "version": "1.0.0",
+      "framework": "Add-on",
+      "tags": [],
+      "image": "/uploads/narko-ara-jncl.webp",
+      "file": "/files/file-my724mq5-oelat6.zip",
+      "fileName": "policejjskijj-broneavtomobil-otokar_1796830810_742441_fivem.zip",
+      "fileSize": 7576196
+    }
+  ]
+}
